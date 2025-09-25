@@ -49,12 +49,3 @@ def setup_logging(config):
     )
 
     logging.info("Logging initialized.")
-
-# Example usage
-if __name__ == "__main__":
-    config_loader = ConfigLoader()
-    config = config_loader.config
-    setup_logging(config)
-
-    print("Top N countries to report:", config_loader.get("settings", "top_n_countries"))
-    print("COVID API URL:", config_loader.get("api", "base_url"))
