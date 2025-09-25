@@ -3,3 +3,18 @@
 2025-09-25 13:20:44 - INFO - Logging initialized.
 2025-09-25 13:20:44 - INFO - Starting COVID-19 Data Pipeline
 2025-09-25 13:20:46 - INFO - Raw data snapshot saved: ./data\raw\covid_snapshot.json
+2025-09-25 14:48:29 - INFO - Logging initialized.
+2025-09-25 14:48:29 - INFO - Starting COVID-19 Data Pipeline
+2025-09-25 14:48:32 - INFO - Raw data snapshot saved: ./data\raw\covid_snapshot.json
+2025-09-25 14:48:32 - INFO - Parsed 231 country records
+2025-09-25 14:48:32 - INFO - Growth rate calculated for all countries
+2025-09-25 14:48:32 - INFO - Aggregated data by continent: dict_keys(['Asia', 'Europe', 'Africa', 'North America', 'South America', 'Australia-Oceania', ''])
+2025-09-25 14:48:32 - INFO - Processed data saved in CSV, JSON, Excel formats
+2025-09-25 16:07:07 - INFO - Logging initialized.
+2025-09-25 16:07:07 - INFO - Starting COVID-19 Data Pipeline
+2025-09-25 16:07:10 - INFO - Raw data snapshot saved: ./data\raw\covid_snapshot.json
+2025-09-25 16:07:10 - INFO - Parsed 231 country records
+2025-09-25 16:07:10 - INFO - Growth rate calculated for all countries
+2025-09-25 16:07:10 - INFO - Aggregated data by continent: dict_keys(['Asia', 'Europe', 'Africa', 'North America', 'South America', 'Australia-Oceania', ''])
+2025-09-25 16:07:12 - INFO - Processed data saved in CSV, JSON, Excel formats
+2025-09-25 16:07:12 - INFO - Top 5 countries report generated

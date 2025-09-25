@@ -1,0 +1,2081 @@
+[
+    {
+        "country": "Afghanistan",
+        "continent": "Asia",
+        "cases": 234174,
+        "todayCases": 0,
+        "deaths": 7996,
+        "recovered": 211080,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Albania",
+        "continent": "Europe",
+        "cases": 334863,
+        "todayCases": 0,
+        "deaths": 3605,
+        "recovered": 330233,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Algeria",
+        "continent": "Africa",
+        "cases": 272010,
+        "todayCases": 0,
+        "deaths": 6881,
+        "recovered": 183061,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Andorra",
+        "continent": "Europe",
+        "cases": 48015,
+        "todayCases": 0,
+        "deaths": 165,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Angola",
+        "continent": "Africa",
+        "cases": 107327,
+        "todayCases": 0,
+        "deaths": 1937,
+        "recovered": 103419,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Anguilla",
+        "continent": "North America",
+        "cases": 3904,
+        "todayCases": 0,
+        "deaths": 12,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Antigua and Barbuda",
+        "continent": "North America",
+        "cases": 9106,
+        "todayCases": 0,
+        "deaths": 146,
+        "recovered": 8954,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Argentina",
+        "continent": "South America",
+        "cases": 10128845,
+        "todayCases": 0,
+        "deaths": 130841,
+        "recovered": 9997258,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Armenia",
+        "continent": "Asia",
+        "cases": 451831,
+        "todayCases": 0,
+        "deaths": 8777,
+        "recovered": 435162,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Aruba",
+        "continent": "North America",
+        "cases": 44224,
+        "todayCases": 0,
+        "deaths": 292,
+        "recovered": 42438,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Australia",
+        "continent": "Australia-Oceania",
+        "cases": 11853144,
+        "todayCases": 0,
+        "deaths": 24414,
+        "recovered": 11820014,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Austria",
+        "continent": "Europe",
+        "cases": 6081287,
+        "todayCases": 0,
+        "deaths": 22542,
+        "recovered": 6054934,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Azerbaijan",
+        "continent": "Asia",
+        "cases": 835234,
+        "todayCases": 0,
+        "deaths": 10400,
+        "recovered": 824089,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Bahamas",
+        "continent": "North America",
+        "cases": 38084,
+        "todayCases": 0,
+        "deaths": 844,
+        "recovered": 36366,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Bahrain",
+        "continent": "Asia",
+        "cases": 729549,
+        "todayCases": 0,
+        "deaths": 1574,
+        "recovered": 727915,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Bangladesh",
+        "continent": "Asia",
+        "cases": 2049377,
+        "todayCases": 0,
+        "deaths": 29493,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Barbados",
+        "continent": "North America",
+        "cases": 110578,
+        "todayCases": 0,
+        "deaths": 648,
+        "recovered": 108647,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Belarus",
+        "continent": "Europe",
+        "cases": 994037,
+        "todayCases": 0,
+        "deaths": 7118,
+        "recovered": 985592,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Belgium",
+        "continent": "Europe",
+        "cases": 4861695,
+        "todayCases": 0,
+        "deaths": 34376,
+        "recovered": 4826798,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Belize",
+        "continent": "North America",
+        "cases": 71409,
+        "todayCases": 0,
+        "deaths": 688,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Benin",
+        "continent": "Africa",
+        "cases": 28036,
+        "todayCases": 0,
+        "deaths": 163,
+        "recovered": 27847,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Bermuda",
+        "continent": "North America",
+        "cases": 18860,
+        "todayCases": 0,
+        "deaths": 165,
+        "recovered": 18685,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Bhutan",
+        "continent": "Asia",
+        "cases": 62697,
+        "todayCases": 0,
+        "deaths": 21,
+        "recovered": 61564,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Bolivia",
+        "continent": "South America",
+        "cases": 1212131,
+        "todayCases": 0,
+        "deaths": 22407,
+        "recovered": 1177145,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Bosnia",
+        "continent": "Europe",
+        "cases": 403615,
+        "todayCases": 0,
+        "deaths": 16388,
+        "recovered": 379084,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Botswana",
+        "continent": "Africa",
+        "cases": 330638,
+        "todayCases": 0,
+        "deaths": 2801,
+        "recovered": 327049,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Brazil",
+        "continent": "South America",
+        "cases": 38743918,
+        "todayCases": 0,
+        "deaths": 711380,
+        "recovered": 36249161,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "British Virgin Islands",
+        "continent": "North America",
+        "cases": 7392,
+        "todayCases": 0,
+        "deaths": 64,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Brunei",
+        "continent": "Asia",
+        "cases": 343719,
+        "todayCases": 0,
+        "deaths": 225,
+        "recovered": 243601,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Bulgaria",
+        "continent": "Europe",
+        "cases": 1339851,
+        "todayCases": 0,
+        "deaths": 38748,
+        "recovered": 1292944,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Burkina Faso",
+        "continent": "Africa",
+        "cases": 22114,
+        "todayCases": 0,
+        "deaths": 400,
+        "recovered": 21596,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Burundi",
+        "continent": "Africa",
+        "cases": 54721,
+        "todayCases": 0,
+        "deaths": 38,
+        "recovered": 53569,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Cabo Verde",
+        "continent": "Africa",
+        "cases": 64477,
+        "todayCases": 0,
+        "deaths": 417,
+        "recovered": 63755,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Cambodia",
+        "continent": "Asia",
+        "cases": 139103,
+        "todayCases": 0,
+        "deaths": 3056,
+        "recovered": 136044,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Cameroon",
+        "continent": "Africa",
+        "cases": 125379,
+        "todayCases": 0,
+        "deaths": 1974,
+        "recovered": 123280,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Canada",
+        "continent": "North America",
+        "cases": 4946090,
+        "todayCases": 0,
+        "deaths": 59034,
+        "recovered": 4881312,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Caribbean Netherlands",
+        "continent": "North America",
+        "cases": 11682,
+        "todayCases": 0,
+        "deaths": 38,
+        "recovered": 10476,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Cayman Islands",
+        "continent": "North America",
+        "cases": 31472,
+        "todayCases": 0,
+        "deaths": 37,
+        "recovered": 8553,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Central African Republic",
+        "continent": "Africa",
+        "cases": 15440,
+        "todayCases": 0,
+        "deaths": 113,
+        "recovered": 15200,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Chad",
+        "continent": "Africa",
+        "cases": 7701,
+        "todayCases": 0,
+        "deaths": 194,
+        "recovered": 4874,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Channel Islands",
+        "continent": "Europe",
+        "cases": 101717,
+        "todayCases": 0,
+        "deaths": 228,
+        "recovered": 101321,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Chile",
+        "continent": "South America",
+        "cases": 5384853,
+        "todayCases": 0,
+        "deaths": 64497,
+        "recovered": 5252450,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "China",
+        "continent": "Asia",
+        "cases": 503302,
+        "todayCases": 0,
+        "deaths": 5272,
+        "recovered": 379053,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Colombia",
+        "continent": "South America",
+        "cases": 6400173,
+        "todayCases": 0,
+        "deaths": 143200,
+        "recovered": 6212152,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Comoros",
+        "continent": "Africa",
+        "cases": 9109,
+        "todayCases": 0,
+        "deaths": 161,
+        "recovered": 8939,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Congo",
+        "continent": "Africa",
+        "cases": 25375,
+        "todayCases": 0,
+        "deaths": 386,
+        "recovered": 24006,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Cook Islands",
+        "continent": "Australia-Oceania",
+        "cases": 7203,
+        "todayCases": 0,
+        "deaths": 2,
+        "recovered": 7150,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Costa Rica",
+        "continent": "North America",
+        "cases": 1238883,
+        "todayCases": 0,
+        "deaths": 9428,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Croatia",
+        "continent": "Europe",
+        "cases": 1309728,
+        "todayCases": 0,
+        "deaths": 18687,
+        "recovered": 1258432,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Cuba",
+        "continent": "North America",
+        "cases": 1115251,
+        "todayCases": 0,
+        "deaths": 8530,
+        "recovered": 1106660,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Cura\u00e7ao",
+        "continent": "North America",
+        "cases": 45986,
+        "todayCases": 0,
+        "deaths": 295,
+        "recovered": 44720,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Cyprus",
+        "continent": "Asia",
+        "cases": 681110,
+        "todayCases": 0,
+        "deaths": 1365,
+        "recovered": 679745,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Czechia",
+        "continent": "Europe",
+        "cases": 4759041,
+        "todayCases": 0,
+        "deaths": 43517,
+        "recovered": 4715206,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "C\u00f4te d'Ivoire",
+        "continent": "Africa",
+        "cases": 88384,
+        "todayCases": 0,
+        "deaths": 835,
+        "recovered": 87497,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "DRC",
+        "continent": "Africa",
+        "cases": 99338,
+        "todayCases": 0,
+        "deaths": 1468,
+        "recovered": 84489,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Denmark",
+        "continent": "Europe",
+        "cases": 3183756,
+        "todayCases": 0,
+        "deaths": 8814,
+        "recovered": 3174942,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Diamond Princess",
+        "continent": "",
+        "cases": 712,
+        "todayCases": 0,
+        "deaths": 13,
+        "recovered": 699,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Djibouti",
+        "continent": "Africa",
+        "cases": 15690,
+        "todayCases": 0,
+        "deaths": 189,
+        "recovered": 15427,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Dominica",
+        "continent": "North America",
+        "cases": 16038,
+        "todayCases": 0,
+        "deaths": 74,
+        "recovered": 15964,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Dominican Republic",
+        "continent": "North America",
+        "cases": 675890,
+        "todayCases": 0,
+        "deaths": 4384,
+        "recovered": 671316,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Ecuador",
+        "continent": "South America",
+        "cases": 1070188,
+        "todayCases": 0,
+        "deaths": 36043,
+        "recovered": 1034145,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Egypt",
+        "continent": "Africa",
+        "cases": 516023,
+        "todayCases": 0,
+        "deaths": 24613,
+        "recovered": 442182,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "El Salvador",
+        "continent": "North America",
+        "cases": 201855,
+        "todayCases": 0,
+        "deaths": 4230,
+        "recovered": 179410,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Equatorial Guinea",
+        "continent": "Africa",
+        "cases": 17229,
+        "todayCases": 0,
+        "deaths": 183,
+        "recovered": 16907,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Eritrea",
+        "continent": "Africa",
+        "cases": 10189,
+        "todayCases": 0,
+        "deaths": 103,
+        "recovered": 10086,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Estonia",
+        "continent": "Europe",
+        "cases": 628070,
+        "todayCases": 0,
+        "deaths": 3001,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Ethiopia",
+        "continent": "Africa",
+        "cases": 501157,
+        "todayCases": 0,
+        "deaths": 7574,
+        "recovered": 488171,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Falkland Islands (Malvinas)",
+        "continent": "South America",
+        "cases": 1930,
+        "todayCases": 0,
+        "deaths": 0,
+        "recovered": 1930,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Faroe Islands",
+        "continent": "Europe",
+        "cases": 34658,
+        "todayCases": 0,
+        "deaths": 28,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Fiji",
+        "continent": "Australia-Oceania",
+        "cases": 69117,
+        "todayCases": 0,
+        "deaths": 885,
+        "recovered": 67226,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Finland",
+        "continent": "Europe",
+        "cases": 1516117,
+        "todayCases": 0,
+        "deaths": 11958,
+        "recovered": 1503989,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "France",
+        "continent": "Europe",
+        "cases": 40138560,
+        "todayCases": 0,
+        "deaths": 167642,
+        "recovered": 39970918,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "French Guiana",
+        "continent": "South America",
+        "cases": 98041,
+        "todayCases": 0,
+        "deaths": 420,
+        "recovered": 11254,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "French Polynesia",
+        "continent": "Australia-Oceania",
+        "cases": 79254,
+        "todayCases": 0,
+        "deaths": 650,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Gabon",
+        "continent": "Africa",
+        "cases": 49051,
+        "todayCases": 0,
+        "deaths": 307,
+        "recovered": 48674,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Gambia",
+        "continent": "Africa",
+        "cases": 12626,
+        "todayCases": 0,
+        "deaths": 372,
+        "recovered": 12189,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Georgia",
+        "continent": "Asia",
+        "cases": 1861665,
+        "todayCases": 0,
+        "deaths": 17132,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Germany",
+        "continent": "Europe",
+        "cases": 38828995,
+        "todayCases": 0,
+        "deaths": 183027,
+        "recovered": 38240600,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Ghana",
+        "continent": "Africa",
+        "cases": 171889,
+        "todayCases": 0,
+        "deaths": 1462,
+        "recovered": 170425,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Gibraltar",
+        "continent": "Europe",
+        "cases": 20550,
+        "todayCases": 0,
+        "deaths": 113,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Greece",
+        "continent": "Europe",
+        "cases": 6101379,
+        "todayCases": 0,
+        "deaths": 37869,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Greenland",
+        "continent": "North America",
+        "cases": 11971,
+        "todayCases": 0,
+        "deaths": 21,
+        "recovered": 2761,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Grenada",
+        "continent": "North America",
+        "cases": 19693,
+        "todayCases": 0,
+        "deaths": 238,
+        "recovered": 19358,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Guadeloupe",
+        "continent": "North America",
+        "cases": 203235,
+        "todayCases": 0,
+        "deaths": 1021,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Guatemala",
+        "continent": "North America",
+        "cases": 1291293,
+        "todayCases": 0,
+        "deaths": 20289,
+        "recovered": 1269891,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Guinea",
+        "continent": "Africa",
+        "cases": 38572,
+        "todayCases": 0,
+        "deaths": 468,
+        "recovered": 37757,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Guinea-Bissau",
+        "continent": "Africa",
+        "cases": 9614,
+        "todayCases": 0,
+        "deaths": 177,
+        "recovered": 8929,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Guyana",
+        "continent": "South America",
+        "cases": 74137,
+        "todayCases": 0,
+        "deaths": 1300,
+        "recovered": 72013,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Haiti",
+        "continent": "North America",
+        "cases": 34667,
+        "todayCases": 0,
+        "deaths": 860,
+        "recovered": 33734,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Holy See (Vatican City State)",
+        "continent": "Europe",
+        "cases": 29,
+        "todayCases": 0,
+        "deaths": 0,
+        "recovered": 29,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Honduras",
+        "continent": "North America",
+        "cases": 474590,
+        "todayCases": 0,
+        "deaths": 11165,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Hong Kong",
+        "continent": "Asia",
+        "cases": 2937609,
+        "todayCases": 0,
+        "deaths": 14924,
+        "recovered": 2916005,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Hungary",
+        "continent": "Europe",
+        "cases": 2230232,
+        "todayCases": 0,
+        "deaths": 49048,
+        "recovered": 2152155,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Iceland",
+        "continent": "Europe",
+        "cases": 209906,
+        "todayCases": 0,
+        "deaths": 229,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "India",
+        "continent": "Asia",
+        "cases": 45035393,
+        "todayCases": 0,
+        "deaths": 533570,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Indonesia",
+        "continent": "Asia",
+        "cases": 6829221,
+        "todayCases": 0,
+        "deaths": 162063,
+        "recovered": 6647104,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Iran",
+        "continent": "Asia",
+        "cases": 7627186,
+        "todayCases": 0,
+        "deaths": 146811,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Iraq",
+        "continent": "Asia",
+        "cases": 2465545,
+        "todayCases": 0,
+        "deaths": 25375,
+        "recovered": 2439497,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Ireland",
+        "continent": "Europe",
+        "cases": 1734582,
+        "todayCases": 0,
+        "deaths": 9491,
+        "recovered": 1724921,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Isle of Man",
+        "continent": "Europe",
+        "cases": 38008,
+        "todayCases": 0,
+        "deaths": 116,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Israel",
+        "continent": "Asia",
+        "cases": 4841772,
+        "todayCases": 0,
+        "deaths": 12707,
+        "recovered": 4798473,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Italy",
+        "continent": "Europe",
+        "cases": 26723249,
+        "todayCases": 0,
+        "deaths": 196487,
+        "recovered": 26361218,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Jamaica",
+        "continent": "North America",
+        "cases": 156869,
+        "todayCases": 0,
+        "deaths": 3756,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Japan",
+        "continent": "Asia",
+        "cases": 33803572,
+        "todayCases": 0,
+        "deaths": 74694,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Jordan",
+        "continent": "Asia",
+        "cases": 1746997,
+        "todayCases": 0,
+        "deaths": 14122,
+        "recovered": 1731007,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Kazakhstan",
+        "continent": "Asia",
+        "cases": 1411831,
+        "todayCases": 0,
+        "deaths": 13848,
+        "recovered": 1383020,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Kenya",
+        "continent": "Africa",
+        "cases": 344130,
+        "todayCases": 0,
+        "deaths": 5689,
+        "recovered": 337309,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Kiribati",
+        "continent": "Australia-Oceania",
+        "cases": 5085,
+        "todayCases": 0,
+        "deaths": 24,
+        "recovered": 2703,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Kuwait",
+        "continent": "Asia",
+        "cases": 667158,
+        "todayCases": 0,
+        "deaths": 2570,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Kyrgyzstan",
+        "continent": "Asia",
+        "cases": 206897,
+        "todayCases": 0,
+        "deaths": 2991,
+        "recovered": 196406,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Lao People's Democratic Republic",
+        "continent": "Asia",
+        "cases": 218970,
+        "todayCases": 0,
+        "deaths": 758,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Latvia",
+        "continent": "Europe",
+        "cases": 982505,
+        "todayCases": 0,
+        "deaths": 6715,
+        "recovered": 971406,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Lebanon",
+        "continent": "Asia",
+        "cases": 1243838,
+        "todayCases": 0,
+        "deaths": 10952,
+        "recovered": 1087587,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Lesotho",
+        "continent": "Africa",
+        "cases": 36138,
+        "todayCases": 0,
+        "deaths": 723,
+        "recovered": 25980,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Liberia",
+        "continent": "Africa",
+        "cases": 8090,
+        "todayCases": 0,
+        "deaths": 295,
+        "recovered": 7783,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Libyan Arab Jamahiriya",
+        "continent": "Africa",
+        "cases": 507274,
+        "todayCases": 0,
+        "deaths": 6437,
+        "recovered": 500835,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Liechtenstein",
+        "continent": "Europe",
+        "cases": 21574,
+        "todayCases": 0,
+        "deaths": 94,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Lithuania",
+        "continent": "Europe",
+        "cases": 1397806,
+        "todayCases": 0,
+        "deaths": 9897,
+        "recovered": 1387478,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Luxembourg",
+        "continent": "Europe",
+        "cases": 391232,
+        "todayCases": 0,
+        "deaths": 1232,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "MS Zaandam",
+        "continent": "",
+        "cases": 9,
+        "todayCases": 0,
+        "deaths": 2,
+        "recovered": 7,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Macao",
+        "continent": "Asia",
+        "cases": 27673,
+        "todayCases": 0,
+        "deaths": 123,
+        "recovered": 3487,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Macedonia",
+        "continent": "Europe",
+        "cases": 350567,
+        "todayCases": 0,
+        "deaths": 9976,
+        "recovered": 337068,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Madagascar",
+        "continent": "Africa",
+        "cases": 68486,
+        "todayCases": 0,
+        "deaths": 1426,
+        "recovered": 66862,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Malawi",
+        "continent": "Africa",
+        "cases": 89535,
+        "todayCases": 0,
+        "deaths": 2686,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Malaysia",
+        "continent": "Asia",
+        "cases": 5278406,
+        "todayCases": 0,
+        "deaths": 37348,
+        "recovered": 5233268,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Maldives",
+        "continent": "Asia",
+        "cases": 186694,
+        "todayCases": 0,
+        "deaths": 316,
+        "recovered": 163687,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Mali",
+        "continent": "Africa",
+        "cases": 33164,
+        "todayCases": 0,
+        "deaths": 743,
+        "recovered": 32332,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Malta",
+        "continent": "Europe",
+        "cases": 121420,
+        "todayCases": 0,
+        "deaths": 885,
+        "recovered": 120149,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Marshall Islands",
+        "continent": "Australia-Oceania",
+        "cases": 16138,
+        "todayCases": 0,
+        "deaths": 17,
+        "recovered": 16121,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Martinique",
+        "continent": "North America",
+        "cases": 230354,
+        "todayCases": 0,
+        "deaths": 1102,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Mauritania",
+        "continent": "Africa",
+        "cases": 63848,
+        "todayCases": 0,
+        "deaths": 997,
+        "recovered": 62471,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Mauritius",
+        "continent": "Africa",
+        "cases": 43025,
+        "todayCases": 0,
+        "deaths": 1051,
+        "recovered": 41278,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Mayotte",
+        "continent": "Africa",
+        "cases": 42027,
+        "todayCases": 0,
+        "deaths": 188,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Mexico",
+        "continent": "North America",
+        "cases": 7702809,
+        "todayCases": 0,
+        "deaths": 334958,
+        "recovered": 6899865,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Micronesia",
+        "continent": "Australia-Oceania",
+        "cases": 26547,
+        "todayCases": 0,
+        "deaths": 65,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Moldova",
+        "continent": "Europe",
+        "cases": 635145,
+        "todayCases": 0,
+        "deaths": 12218,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Monaco",
+        "continent": "Europe",
+        "cases": 17181,
+        "todayCases": 0,
+        "deaths": 67,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Mongolia",
+        "continent": "Asia",
+        "cases": 1011496,
+        "todayCases": 0,
+        "deaths": 2284,
+        "recovered": 1009212,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Montenegro",
+        "continent": "Europe",
+        "cases": 296542,
+        "todayCases": 0,
+        "deaths": 2846,
+        "recovered": 291794,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Montserrat",
+        "continent": "North America",
+        "cases": 1403,
+        "todayCases": 0,
+        "deaths": 8,
+        "recovered": 1376,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Morocco",
+        "continent": "Africa",
+        "cases": 1278992,
+        "todayCases": 0,
+        "deaths": 16303,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Mozambique",
+        "continent": "Africa",
+        "cases": 233731,
+        "todayCases": 0,
+        "deaths": 2250,
+        "recovered": 228805,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Myanmar",
+        "continent": "Asia",
+        "cases": 641873,
+        "todayCases": 0,
+        "deaths": 19495,
+        "recovered": 620159,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "N. Korea",
+        "continent": "Asia",
+        "cases": 4772813,
+        "todayCases": 0,
+        "deaths": 74,
+        "recovered": 4772739,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Namibia",
+        "continent": "Africa",
+        "cases": 172389,
+        "todayCases": 0,
+        "deaths": 4106,
+        "recovered": 167099,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Nauru",
+        "continent": "Australia-Oceania",
+        "cases": 5393,
+        "todayCases": 0,
+        "deaths": 1,
+        "recovered": 5347,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Nepal",
+        "continent": "Asia",
+        "cases": 1003450,
+        "todayCases": 0,
+        "deaths": 12031,
+        "recovered": 991322,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Netherlands",
+        "continent": "Europe",
+        "cases": 8635786,
+        "todayCases": 0,
+        "deaths": 22992,
+        "recovered": 8612599,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "New Caledonia",
+        "continent": "Australia-Oceania",
+        "cases": 80064,
+        "todayCases": 0,
+        "deaths": 314,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "New Zealand",
+        "continent": "Australia-Oceania",
+        "cases": 2621111,
+        "todayCases": 0,
+        "deaths": 5697,
+        "recovered": 2613791,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Nicaragua",
+        "continent": "North America",
+        "cases": 18491,
+        "todayCases": 0,
+        "deaths": 225,
+        "recovered": 4225,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Niger",
+        "continent": "Africa",
+        "cases": 9931,
+        "todayCases": 0,
+        "deaths": 312,
+        "recovered": 8890,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Nigeria",
+        "continent": "Africa",
+        "cases": 267188,
+        "todayCases": 0,
+        "deaths": 3155,
+        "recovered": 259953,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Niue",
+        "continent": "Australia-Oceania",
+        "cases": 1059,
+        "todayCases": 0,
+        "deaths": 0,
+        "recovered": 1056,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Norway",
+        "continent": "Europe",
+        "cases": 1509732,
+        "todayCases": 0,
+        "deaths": 6638,
+        "recovered": 1503094,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Oman",
+        "continent": "Asia",
+        "cases": 399449,
+        "todayCases": 0,
+        "deaths": 4628,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Pakistan",
+        "continent": "Asia",
+        "cases": 1581936,
+        "todayCases": 0,
+        "deaths": 30664,
+        "recovered": 1538689,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Palau",
+        "continent": "Australia-Oceania",
+        "cases": 6290,
+        "todayCases": 0,
+        "deaths": 10,
+        "recovered": 6276,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Palestine",
+        "continent": "Asia",
+        "cases": 621008,
+        "todayCases": 0,
+        "deaths": 5404,
+        "recovered": 615445,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Panama",
+        "continent": "North America",
+        "cases": 1059893,
+        "todayCases": 0,
+        "deaths": 8727,
+        "recovered": 1051102,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Papua New Guinea",
+        "continent": "Australia-Oceania",
+        "cases": 46864,
+        "todayCases": 0,
+        "deaths": 670,
+        "recovered": 46168,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Paraguay",
+        "continent": "South America",
+        "cases": 837602,
+        "todayCases": 0,
+        "deaths": 20155,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Peru",
+        "continent": "South America",
+        "cases": 4572667,
+        "todayCases": 0,
+        "deaths": 222161,
+        "recovered": 4350506,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Philippines",
+        "continent": "Asia",
+        "cases": 4140383,
+        "todayCases": 0,
+        "deaths": 66864,
+        "recovered": 4067381,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Poland",
+        "continent": "Europe",
+        "cases": 6661991,
+        "todayCases": 0,
+        "deaths": 120598,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Portugal",
+        "continent": "Europe",
+        "cases": 5643062,
+        "todayCases": 0,
+        "deaths": 28126,
+        "recovered": 5614809,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Qatar",
+        "continent": "Asia",
+        "cases": 514524,
+        "todayCases": 0,
+        "deaths": 690,
+        "recovered": 513687,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Romania",
+        "continent": "Europe",
+        "cases": 3529735,
+        "todayCases": 0,
+        "deaths": 68929,
+        "recovered": 3460149,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Russia",
+        "continent": "Europe",
+        "cases": 24124215,
+        "todayCases": 0,
+        "deaths": 402756,
+        "recovered": 23545818,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Rwanda",
+        "continent": "Africa",
+        "cases": 133518,
+        "todayCases": 0,
+        "deaths": 1468,
+        "recovered": 132039,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "R\u00e9union",
+        "continent": "Africa",
+        "cases": 494595,
+        "todayCases": 0,
+        "deaths": 921,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "S. Korea",
+        "continent": "Asia",
+        "cases": 34571873,
+        "todayCases": 0,
+        "deaths": 35934,
+        "recovered": 34535939,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Saint Helena",
+        "continent": "Africa",
+        "cases": 2166,
+        "todayCases": 0,
+        "deaths": 0,
+        "recovered": 2,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Saint Kitts and Nevis",
+        "continent": "North America",
+        "cases": 6607,
+        "todayCases": 0,
+        "deaths": 48,
+        "recovered": 6559,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Saint Lucia",
+        "continent": "North America",
+        "cases": 30215,
+        "todayCases": 0,
+        "deaths": 410,
+        "recovered": 29805,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Saint Martin",
+        "continent": "North America",
+        "cases": 12324,
+        "todayCases": 0,
+        "deaths": 63,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Saint Pierre Miquelon",
+        "continent": "North America",
+        "cases": 3452,
+        "todayCases": 0,
+        "deaths": 2,
+        "recovered": 2449,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Saint Vincent and the Grenadines",
+        "continent": "North America",
+        "cases": 9674,
+        "todayCases": 0,
+        "deaths": 124,
+        "recovered": 9493,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Samoa",
+        "continent": "Australia-Oceania",
+        "cases": 17006,
+        "todayCases": 0,
+        "deaths": 31,
+        "recovered": 1605,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "San Marino",
+        "continent": "Europe",
+        "cases": 26185,
+        "todayCases": 0,
+        "deaths": 128,
+        "recovered": 26011,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Sao Tome and Principe",
+        "continent": "Africa",
+        "cases": 6778,
+        "todayCases": 0,
+        "deaths": 80,
+        "recovered": 6685,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Saudi Arabia",
+        "continent": "Asia",
+        "cases": 841469,
+        "todayCases": 0,
+        "deaths": 9646,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Senegal",
+        "continent": "Africa",
+        "cases": 89053,
+        "todayCases": 0,
+        "deaths": 1971,
+        "recovered": 87024,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Serbia",
+        "continent": "Europe",
+        "cases": 2615054,
+        "todayCases": 0,
+        "deaths": 18057,
+        "recovered": 2596608,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Seychelles",
+        "continent": "Africa",
+        "cases": 51220,
+        "todayCases": 0,
+        "deaths": 172,
+        "recovered": 51048,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Sierra Leone",
+        "continent": "Africa",
+        "cases": 7779,
+        "todayCases": 0,
+        "deaths": 126,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Singapore",
+        "continent": "Asia",
+        "cases": 3006155,
+        "todayCases": 0,
+        "deaths": 2024,
+        "recovered": 3004131,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Sint Maarten",
+        "continent": "North America",
+        "cases": 11051,
+        "todayCases": 0,
+        "deaths": 92,
+        "recovered": 10905,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Slovakia",
+        "continent": "Europe",
+        "cases": 1877605,
+        "todayCases": 0,
+        "deaths": 21224,
+        "recovered": 1856381,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Slovenia",
+        "continent": "Europe",
+        "cases": 1356546,
+        "todayCases": 0,
+        "deaths": 7100,
+        "recovered": 1349424,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Solomon Islands",
+        "continent": "Australia-Oceania",
+        "cases": 25954,
+        "todayCases": 0,
+        "deaths": 199,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Somalia",
+        "continent": "Africa",
+        "cases": 27334,
+        "todayCases": 0,
+        "deaths": 1361,
+        "recovered": 13182,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "South Africa",
+        "continent": "Africa",
+        "cases": 4076463,
+        "todayCases": 0,
+        "deaths": 102595,
+        "recovered": 3912506,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "South Sudan",
+        "continent": "Africa",
+        "cases": 18819,
+        "todayCases": 0,
+        "deaths": 147,
+        "recovered": 18115,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Spain",
+        "continent": "Europe",
+        "cases": 13914811,
+        "todayCases": 0,
+        "deaths": 121760,
+        "recovered": 13762417,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Sri Lanka",
+        "continent": "Asia",
+        "cases": 672754,
+        "todayCases": 0,
+        "deaths": 16897,
+        "recovered": 655852,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "St. Barth",
+        "continent": "North America",
+        "cases": 5507,
+        "todayCases": 0,
+        "deaths": 6,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Sudan",
+        "continent": "Africa",
+        "cases": 63993,
+        "todayCases": 0,
+        "deaths": 5046,
+        "recovered": 58947,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Suriname",
+        "continent": "South America",
+        "cases": 82588,
+        "todayCases": 0,
+        "deaths": 1408,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Swaziland",
+        "continent": "Africa",
+        "cases": 75191,
+        "todayCases": 0,
+        "deaths": 1427,
+        "recovered": 73116,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Sweden",
+        "continent": "Europe",
+        "cases": 2754129,
+        "todayCases": 0,
+        "deaths": 27407,
+        "recovered": 2726492,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Switzerland",
+        "continent": "Europe",
+        "cases": 4453053,
+        "todayCases": 0,
+        "deaths": 14452,
+        "recovered": 4438309,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Syrian Arab Republic",
+        "continent": "Asia",
+        "cases": 57743,
+        "todayCases": 0,
+        "deaths": 3165,
+        "recovered": 54578,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Taiwan",
+        "continent": "Asia",
+        "cases": 10241523,
+        "todayCases": 0,
+        "deaths": 19005,
+        "recovered": 10222518,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Tajikistan",
+        "continent": "Asia",
+        "cases": 17786,
+        "todayCases": 0,
+        "deaths": 125,
+        "recovered": 17264,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Tanzania",
+        "continent": "Africa",
+        "cases": 43223,
+        "todayCases": 0,
+        "deaths": 846,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Thailand",
+        "continent": "Asia",
+        "cases": 4770149,
+        "todayCases": 0,
+        "deaths": 34586,
+        "recovered": 4692636,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Timor-Leste",
+        "continent": "Asia",
+        "cases": 23460,
+        "todayCases": 0,
+        "deaths": 138,
+        "recovered": 23102,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Togo",
+        "continent": "Africa",
+        "cases": 39572,
+        "todayCases": 0,
+        "deaths": 290,
+        "recovered": 39281,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Tokelau",
+        "continent": "Australia-Oceania",
+        "cases": 80,
+        "todayCases": 0,
+        "deaths": 0,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Tonga",
+        "continent": "Australia-Oceania",
+        "cases": 16950,
+        "todayCases": 0,
+        "deaths": 13,
+        "recovered": 15638,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Trinidad and Tobago",
+        "continent": "North America",
+        "cases": 191496,
+        "todayCases": 0,
+        "deaths": 4390,
+        "recovered": 187078,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Tunisia",
+        "continent": "Africa",
+        "cases": 1153361,
+        "todayCases": 0,
+        "deaths": 29423,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Turkey",
+        "continent": "Asia",
+        "cases": 17232066,
+        "todayCases": 0,
+        "deaths": 102174,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Turks and Caicos Islands",
+        "continent": "North America",
+        "cases": 6752,
+        "todayCases": 0,
+        "deaths": 40,
+        "recovered": 6709,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Tuvalu",
+        "continent": "Australia-Oceania",
+        "cases": 2943,
+        "todayCases": 0,
+        "deaths": 1,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "UAE",
+        "continent": "Asia",
+        "cases": 1067030,
+        "todayCases": 0,
+        "deaths": 2349,
+        "recovered": 0,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "UK",
+        "continent": "Europe",
+        "cases": 24910387,
+        "todayCases": 0,
+        "deaths": 232112,
+        "recovered": 24678275,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "USA",
+        "continent": "North America",
+        "cases": 111820082,
+        "todayCases": 0,
+        "deaths": 1219487,
+        "recovered": 109814428,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Uganda",
+        "continent": "Africa",
+        "cases": 172149,
+        "todayCases": 0,
+        "deaths": 3632,
+        "recovered": 100431,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Ukraine",
+        "continent": "Europe",
+        "cases": 5557995,
+        "todayCases": 0,
+        "deaths": 112418,
+        "recovered": 5445577,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Uruguay",
+        "continent": "South America",
+        "cases": 1041111,
+        "todayCases": 0,
+        "deaths": 7664,
+        "recovered": 1030944,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Uzbekistan",
+        "continent": "Asia",
+        "cases": 253662,
+        "todayCases": 0,
+        "deaths": 1637,
+        "recovered": 241486,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Vanuatu",
+        "continent": "Australia-Oceania",
+        "cases": 12019,
+        "todayCases": 0,
+        "deaths": 14,
+        "recovered": 11976,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Venezuela",
+        "continent": "South America",
+        "cases": 552695,
+        "todayCases": 0,
+        "deaths": 5856,
+        "recovered": 546537,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Vietnam",
+        "continent": "Asia",
+        "cases": 11625195,
+        "todayCases": 0,
+        "deaths": 43206,
+        "recovered": 10640971,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Wallis and Futuna",
+        "continent": "Australia-Oceania",
+        "cases": 3550,
+        "todayCases": 0,
+        "deaths": 8,
+        "recovered": 438,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Western Sahara",
+        "continent": "Africa",
+        "cases": 10,
+        "todayCases": 0,
+        "deaths": 1,
+        "recovered": 9,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Yemen",
+        "continent": "Asia",
+        "cases": 11945,
+        "todayCases": 0,
+        "deaths": 2159,
+        "recovered": 9124,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Zambia",
+        "continent": "Africa",
+        "cases": 349304,
+        "todayCases": 0,
+        "deaths": 4069,
+        "recovered": 341316,
+        "growth_rate": 0.0
+    },
+    {
+        "country": "Zimbabwe",
+        "continent": "Africa",
+        "cases": 266359,
+        "todayCases": 0,
+        "deaths": 5740,
+        "recovered": 258888,
+        "growth_rate": 0.0
+    }
+]

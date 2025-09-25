@@ -1,0 +1,232 @@
+country,continent,cases,todayCases,deaths,recovered,growth_rate
+Afghanistan,Asia,234174,0,7996,211080,0.0
+Albania,Europe,334863,0,3605,330233,0.0
+Algeria,Africa,272010,0,6881,183061,0.0
+Andorra,Europe,48015,0,165,0,0.0
+Angola,Africa,107327,0,1937,103419,0.0
+Anguilla,North America,3904,0,12,0,0.0
+Antigua and Barbuda,North America,9106,0,146,8954,0.0
+Argentina,South America,10128845,0,130841,9997258,0.0
+Armenia,Asia,451831,0,8777,435162,0.0
+Aruba,North America,44224,0,292,42438,0.0
+Australia,Australia-Oceania,11853144,0,24414,11820014,0.0
+Austria,Europe,6081287,0,22542,6054934,0.0
+Azerbaijan,Asia,835234,0,10400,824089,0.0
+Bahamas,North America,38084,0,844,36366,0.0
+Bahrain,Asia,729549,0,1574,727915,0.0
+Bangladesh,Asia,2049377,0,29493,0,0.0
+Barbados,North America,110578,0,648,108647,0.0
+Belarus,Europe,994037,0,7118,985592,0.0
+Belgium,Europe,4861695,0,34376,4826798,0.0
+Belize,North America,71409,0,688,0,0.0
+Benin,Africa,28036,0,163,27847,0.0
+Bermuda,North America,18860,0,165,18685,0.0
+Bhutan,Asia,62697,0,21,61564,0.0
+Bolivia,South America,1212131,0,22407,1177145,0.0
+Bosnia,Europe,403615,0,16388,379084,0.0
+Botswana,Africa,330638,0,2801,327049,0.0
+Brazil,South America,38743918,0,711380,36249161,0.0
+British Virgin Islands,North America,7392,0,64,0,0.0
+Brunei,Asia,343719,0,225,243601,0.0
+Bulgaria,Europe,1339851,0,38748,1292944,0.0
+Burkina Faso,Africa,22114,0,400,21596,0.0
+Burundi,Africa,54721,0,38,53569,0.0
+Cabo Verde,Africa,64477,0,417,63755,0.0
+Cambodia,Asia,139103,0,3056,136044,0.0
+Cameroon,Africa,125379,0,1974,123280,0.0
+Canada,North America,4946090,0,59034,4881312,0.0
+Caribbean Netherlands,North America,11682,0,38,10476,0.0
+Cayman Islands,North America,31472,0,37,8553,0.0
+Central African Republic,Africa,15440,0,113,15200,0.0
+Chad,Africa,7701,0,194,4874,0.0
+Channel Islands,Europe,101717,0,228,101321,0.0
+Chile,South America,5384853,0,64497,5252450,0.0
+China,Asia,503302,0,5272,379053,0.0
+Colombia,South America,6400173,0,143200,6212152,0.0
+Comoros,Africa,9109,0,161,8939,0.0
+Congo,Africa,25375,0,386,24006,0.0
+Cook Islands,Australia-Oceania,7203,0,2,7150,0.0
+Costa Rica,North America,1238883,0,9428,0,0.0
+Croatia,Europe,1309728,0,18687,1258432,0.0
+Cuba,North America,1115251,0,8530,1106660,0.0
+Curaçao,North America,45986,0,295,44720,0.0
+Cyprus,Asia,681110,0,1365,679745,0.0
+Czechia,Europe,4759041,0,43517,4715206,0.0
+Côte d'Ivoire,Africa,88384,0,835,87497,0.0
+DRC,Africa,99338,0,1468,84489,0.0
+Denmark,Europe,3183756,0,8814,3174942,0.0
+Diamond Princess,,712,0,13,699,0.0
+Djibouti,Africa,15690,0,189,15427,0.0
+Dominica,North America,16038,0,74,15964,0.0
+Dominican Republic,North America,675890,0,4384,671316,0.0
+Ecuador,South America,1070188,0,36043,1034145,0.0
+Egypt,Africa,516023,0,24613,442182,0.0
+El Salvador,North America,201855,0,4230,179410,0.0
+Equatorial Guinea,Africa,17229,0,183,16907,0.0
+Eritrea,Africa,10189,0,103,10086,0.0
+Estonia,Europe,628070,0,3001,0,0.0
+Ethiopia,Africa,501157,0,7574,488171,0.0
+Falkland Islands (Malvinas),South America,1930,0,0,1930,0.0
+Faroe Islands,Europe,34658,0,28,0,0.0
+Fiji,Australia-Oceania,69117,0,885,67226,0.0
+Finland,Europe,1516117,0,11958,1503989,0.0
+France,Europe,40138560,0,167642,39970918,0.0
+French Guiana,South America,98041,0,420,11254,0.0
+French Polynesia,Australia-Oceania,79254,0,650,0,0.0
+Gabon,Africa,49051,0,307,48674,0.0
+Gambia,Africa,12626,0,372,12189,0.0
+Georgia,Asia,1861665,0,17132,0,0.0
+Germany,Europe,38828995,0,183027,38240600,0.0
+Ghana,Africa,171889,0,1462,170425,0.0
+Gibraltar,Europe,20550,0,113,0,0.0
+Greece,Europe,6101379,0,37869,0,0.0
+Greenland,North America,11971,0,21,2761,0.0
+Grenada,North America,19693,0,238,19358,0.0
+Guadeloupe,North America,203235,0,1021,0,0.0
+Guatemala,North America,1291293,0,20289,1269891,0.0
+Guinea,Africa,38572,0,468,37757,0.0
+Guinea-Bissau,Africa,9614,0,177,8929,0.0
+Guyana,South America,74137,0,1300,72013,0.0
+Haiti,North America,34667,0,860,33734,0.0
+Holy See (Vatican City State),Europe,29,0,0,29,0.0
+Honduras,North America,474590,0,11165,0,0.0
+Hong Kong,Asia,2937609,0,14924,2916005,0.0
+Hungary,Europe,2230232,0,49048,2152155,0.0
+Iceland,Europe,209906,0,229,0,0.0
+India,Asia,45035393,0,533570,0,0.0
+Indonesia,Asia,6829221,0,162063,6647104,0.0
+Iran,Asia,7627186,0,146811,0,0.0
+Iraq,Asia,2465545,0,25375,2439497,0.0
+Ireland,Europe,1734582,0,9491,1724921,0.0
+Isle of Man,Europe,38008,0,116,0,0.0
+Israel,Asia,4841772,0,12707,4798473,0.0
+Italy,Europe,26723249,0,196487,26361218,0.0
+Jamaica,North America,156869,0,3756,0,0.0
+Japan,Asia,33803572,0,74694,0,0.0
+Jordan,Asia,1746997,0,14122,1731007,0.0
+Kazakhstan,Asia,1411831,0,13848,1383020,0.0
+Kenya,Africa,344130,0,5689,337309,0.0
+Kiribati,Australia-Oceania,5085,0,24,2703,0.0
+Kuwait,Asia,667158,0,2570,0,0.0
+Kyrgyzstan,Asia,206897,0,2991,196406,0.0
+Lao People's Democratic Republic,Asia,218970,0,758,0,0.0
+Latvia,Europe,982505,0,6715,971406,0.0
+Lebanon,Asia,1243838,0,10952,1087587,0.0
+Lesotho,Africa,36138,0,723,25980,0.0
+Liberia,Africa,8090,0,295,7783,0.0
+Libyan Arab Jamahiriya,Africa,507274,0,6437,500835,0.0
+Liechtenstein,Europe,21574,0,94,0,0.0
+Lithuania,Europe,1397806,0,9897,1387478,0.0
+Luxembourg,Europe,391232,0,1232,0,0.0
+MS Zaandam,,9,0,2,7,0.0
+Macao,Asia,27673,0,123,3487,0.0
+Macedonia,Europe,350567,0,9976,337068,0.0
+Madagascar,Africa,68486,0,1426,66862,0.0
+Malawi,Africa,89535,0,2686,0,0.0
+Malaysia,Asia,5278406,0,37348,5233268,0.0
+Maldives,Asia,186694,0,316,163687,0.0
+Mali,Africa,33164,0,743,32332,0.0
+Malta,Europe,121420,0,885,120149,0.0
+Marshall Islands,Australia-Oceania,16138,0,17,16121,0.0
+Martinique,North America,230354,0,1102,0,0.0
+Mauritania,Africa,63848,0,997,62471,0.0
+Mauritius,Africa,43025,0,1051,41278,0.0
+Mayotte,Africa,42027,0,188,0,0.0
+Mexico,North America,7702809,0,334958,6899865,0.0
+Micronesia,Australia-Oceania,26547,0,65,0,0.0
+Moldova,Europe,635145,0,12218,0,0.0
+Monaco,Europe,17181,0,67,0,0.0
+Mongolia,Asia,1011496,0,2284,1009212,0.0
+Montenegro,Europe,296542,0,2846,291794,0.0
+Montserrat,North America,1403,0,8,1376,0.0
+Morocco,Africa,1278992,0,16303,0,0.0
+Mozambique,Africa,233731,0,2250,228805,0.0
+Myanmar,Asia,641873,0,19495,620159,0.0
+N. Korea,Asia,4772813,0,74,4772739,0.0
+Namibia,Africa,172389,0,4106,167099,0.0
+Nauru,Australia-Oceania,5393,0,1,5347,0.0
+Nepal,Asia,1003450,0,12031,991322,0.0
+Netherlands,Europe,8635786,0,22992,8612599,0.0
+New Caledonia,Australia-Oceania,80064,0,314,0,0.0
+New Zealand,Australia-Oceania,2621111,0,5697,2613791,0.0
+Nicaragua,North America,18491,0,225,4225,0.0
+Niger,Africa,9931,0,312,8890,0.0
+Nigeria,Africa,267188,0,3155,259953,0.0
+Niue,Australia-Oceania,1059,0,0,1056,0.0
+Norway,Europe,1509732,0,6638,1503094,0.0
+Oman,Asia,399449,0,4628,0,0.0
+Pakistan,Asia,1581936,0,30664,1538689,0.0
+Palau,Australia-Oceania,6290,0,10,6276,0.0
+Palestine,Asia,621008,0,5404,615445,0.0
+Panama,North America,1059893,0,8727,1051102,0.0
+Papua New Guinea,Australia-Oceania,46864,0,670,46168,0.0
+Paraguay,South America,837602,0,20155,0,0.0
+Peru,South America,4572667,0,222161,4350506,0.0
+Philippines,Asia,4140383,0,66864,4067381,0.0
+Poland,Europe,6661991,0,120598,0,0.0
+Portugal,Europe,5643062,0,28126,5614809,0.0
+Qatar,Asia,514524,0,690,513687,0.0
+Romania,Europe,3529735,0,68929,3460149,0.0
+Russia,Europe,24124215,0,402756,23545818,0.0
+Rwanda,Africa,133518,0,1468,132039,0.0
+Réunion,Africa,494595,0,921,0,0.0
+S. Korea,Asia,34571873,0,35934,34535939,0.0
+Saint Helena,Africa,2166,0,0,2,0.0
+Saint Kitts and Nevis,North America,6607,0,48,6559,0.0
+Saint Lucia,North America,30215,0,410,29805,0.0
+Saint Martin,North America,12324,0,63,0,0.0
+Saint Pierre Miquelon,North America,3452,0,2,2449,0.0
+Saint Vincent and the Grenadines,North America,9674,0,124,9493,0.0
+Samoa,Australia-Oceania,17006,0,31,1605,0.0
+San Marino,Europe,26185,0,128,26011,0.0
+Sao Tome and Principe,Africa,6778,0,80,6685,0.0
+Saudi Arabia,Asia,841469,0,9646,0,0.0
+Senegal,Africa,89053,0,1971,87024,0.0
+Serbia,Europe,2615054,0,18057,2596608,0.0
+Seychelles,Africa,51220,0,172,51048,0.0
+Sierra Leone,Africa,7779,0,126,0,0.0
+Singapore,Asia,3006155,0,2024,3004131,0.0
+Sint Maarten,North America,11051,0,92,10905,0.0
+Slovakia,Europe,1877605,0,21224,1856381,0.0
+Slovenia,Europe,1356546,0,7100,1349424,0.0
+Solomon Islands,Australia-Oceania,25954,0,199,0,0.0
+Somalia,Africa,27334,0,1361,13182,0.0
+South Africa,Africa,4076463,0,102595,3912506,0.0
+South Sudan,Africa,18819,0,147,18115,0.0
+Spain,Europe,13914811,0,121760,13762417,0.0
+Sri Lanka,Asia,672754,0,16897,655852,0.0
+St. Barth,North America,5507,0,6,0,0.0
+Sudan,Africa,63993,0,5046,58947,0.0
+Suriname,South America,82588,0,1408,0,0.0
+Swaziland,Africa,75191,0,1427,73116,0.0
+Sweden,Europe,2754129,0,27407,2726492,0.0
+Switzerland,Europe,4453053,0,14452,4438309,0.0
+Syrian Arab Republic,Asia,57743,0,3165,54578,0.0
+Taiwan,Asia,10241523,0,19005,10222518,0.0
+Tajikistan,Asia,17786,0,125,17264,0.0
+Tanzania,Africa,43223,0,846,0,0.0
+Thailand,Asia,4770149,0,34586,4692636,0.0
+Timor-Leste,Asia,23460,0,138,23102,0.0
+Togo,Africa,39572,0,290,39281,0.0
+Tokelau,Australia-Oceania,80,0,0,0,0.0
+Tonga,Australia-Oceania,16950,0,13,15638,0.0
+Trinidad and Tobago,North America,191496,0,4390,187078,0.0
+Tunisia,Africa,1153361,0,29423,0,0.0
+Turkey,Asia,17232066,0,102174,0,0.0
+Turks and Caicos Islands,North America,6752,0,40,6709,0.0
+Tuvalu,Australia-Oceania,2943,0,1,0,0.0
+UAE,Asia,1067030,0,2349,0,0.0
+UK,Europe,24910387,0,232112,24678275,0.0
+USA,North America,111820082,0,1219487,109814428,0.0
+Uganda,Africa,172149,0,3632,100431,0.0
+Ukraine,Europe,5557995,0,112418,5445577,0.0
+Uruguay,South America,1041111,0,7664,1030944,0.0
+Uzbekistan,Asia,253662,0,1637,241486,0.0
+Vanuatu,Australia-Oceania,12019,0,14,11976,0.0
+Venezuela,South America,552695,0,5856,546537,0.0
+Vietnam,Asia,11625195,0,43206,10640971,0.0
+Wallis and Futuna,Australia-Oceania,3550,0,8,438,0.0
+Western Sahara,Africa,10,0,1,9,0.0
+Yemen,Asia,11945,0,2159,9124,0.0
+Zambia,Africa,349304,0,4069,341316,0.0
+Zimbabwe,Africa,266359,0,5740,258888,0.0
