@@ -1,0 +1,50 @@
+api:
+  #Base URL for covid 19 API
+  base_url: "https://disease.sh/v3/covid-19"
+  current_data_endpoint: "countries"
+  historical_data_endpoint: "historical"
+  historical_days: 30 # Number of past days to fetch for historical data
+
+paths:
+  data_folder: "./data"
+  raw_folder: "raw"
+  processed_folder: "processed"
+
+ # Output files
+  csv_file: "covid_data.csv"
+  json_file: "covid_data.json"
+  excel_file: "covid_data.xlsx"
+  logs_folder: "./logs"
+  log_file: "covid_tracker.log"
+
+  # Visualization outputs
+  charts_folder: "charts"
+  top_countries_chart: "top_countries.png"
+  historical_chart_template: "{country}_trend.png"
+
+settings:
+  top_n_countries: 5         # Number of top countries to report
+  continents: true           # Whether to aggregate by continent
+  growth_rate: true          # Whether to calculate daily growth rate
+
+logging:
+  level: "INFO"             # Logging level (DEBUG, INFO, WARNING, ERROR)
+  format: "%(asctime)s - %(levelname)s - %(message)s"
+  date_format: "%Y-%m-%d %H:%M:%S"
+
+visualization:
+  figsize: [12, 6]          # Default figure size for plots
+  bar_color: "red"
+  line_color: "blue"
+  rotation: 45               # X-axis label rotation for readability
+
+schedule:
+  run_daily: true
+  run_time: "08:00"          # Time of day to run the pipeline if automated
+
+project:
+  name: "COVID-19 Data Tracker"
+  version: "1.0"
+  author: "Your Name"
+  description: "A modular Python project to fetch, process, and visualize COVID-19 data."
+

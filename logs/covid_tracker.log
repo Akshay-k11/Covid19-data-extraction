@@ -1,0 +1,5 @@
+2025-09-25 13:19:38 - INFO - Logging initialized.
+2025-09-25 13:20:02 - INFO - Logging initialized.
+2025-09-25 13:20:44 - INFO - Logging initialized.
+2025-09-25 13:20:44 - INFO - Starting COVID-19 Data Pipeline
+2025-09-25 13:20:46 - INFO - Raw data snapshot saved: ./data\raw\covid_snapshot.json
